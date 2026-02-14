@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Fynora - Earning App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Telegram & Firebase Scripts -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database-compat.js"></script>
+</head>
+<body>
+
+    <div id="app">
+        <!-- Home Section -->
+        <section id="home" class="page active">
+            <div class="header">
+                <img src="https://api.dicebear.com/7.x/pixel-art/svg?seed=Fynora" class="avatar">
+                <div class="user-info">
+                    <h2 id="userName">X DenGers</h2>
+                    <span class="badge">Lv.3 Newbie</span>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="card"><strong>0.52</strong><p>USDT</p></div>
+                <div class="card"><strong>38</strong><p>FG coin</p></div>
+                <div class="card"><strong>12</strong><p>Completed</p></div>
+            </div>
+
+            <div class="daily-checkin">
+                <span>🎁 Daily Check-in</span>
+                <span class="check-icon">✓</span>
+            </div>
+
+            <h3>🔥 HOT TASKS</h3>
+            <div class="empty-tasks">
+                <p>🦊</p>
+                <p>No available tasks</p>
+            </div>
+        </section>
+
+        <!-- Tasks Section -->
+        <section id="tasks" class="page">
+            <h2 class="title">Task Center</h2>
+            <div class="task-list">
+                <div class="task-item">
+                    <div><p>Follow Twitter (X)</p><span>+10 FG</span></div>
+                    <button onclick="doTask('https://twitter.com/your_handle')">Go</button>
+                </div>
+                <div class="task-item">
+                    <div><p>Join Telegram</p><span>+5 FG</span></div>
+                    <button onclick="doTask('https://t.me/your_channel')">Go</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile" class="page">
+            <div class="profile-header">
+                <div class="large-avatar"></div>
+                <h2>X DenGers</h2>
+                <button class="google-btn" onclick="linkGoogle()">Link Google Account</button>
+            </div>
+            <div class="binding-section">
+                <p>Twitter (X) <span id="twitterStatus" onclick="bindTwitter()">Bind Now</span></p>
+            </div>
+        </section>
+
+        <!-- Bottom Navbar -->
+        <nav class="navbar">
+            <div onclick="showPage('home')">🏠<br>HOME</div>
+            <div onclick="showPage('tasks')">🎯<br>TASKS</div>
+            <div onclick="showPage('profile')">👤<br>PROFILE</div>
+        </nav>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

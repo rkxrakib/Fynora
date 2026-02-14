@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fynora Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database-compat.js"></script>
+    <style>
+        .admin-section { padding: 20px; background: #1c1f26; margin: 10px; border-radius: 10px; border: 1px solid #333; }
+        input, select { width: 100%; padding: 10px; margin: 10px 0; background: #0b0e11; border: 1px solid #444; color: white; }
+        .btn-approve { background: green; margin-right: 5px; }
+        .btn-reject { background: red; }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; color: orange; margin-top: 20px;">Fynora Admin</h1>
+
+    <!-- টাস্ক অ্যাড করার অংশ -->
+    <div class="admin-section">
+        <h3>Add New Task</h3>
+        <input type="text" id="taskTitle" placeholder="Task Title (Ex: Follow Twitter)">
+        <input type="number" id="taskReward" placeholder="Reward (Ex: 10)">
+        <input type="text" id="taskLink" placeholder="Task Link">
+        <select id="taskType">
+            <option value="auto">Automatic (Click to Finish)</option>
+            <option value="manual">Manual (Admin Review)</option>
+        </select>
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- পেন্ডিং টাস্ক রিভিউ অংশ -->
+    <div class="admin-section">
+        <h3>Pending Task Submissions</h3>
+        <div id="pendingTasksList">Loading...</div>
+    </div>
+
+    <!-- ইউজার ম্যানেজমেন্ট অংশ -->
+    <div class="admin-section">
+        <h3>Manage User</h3>
+        <input type="text" id="targetUserId" placeholder="User Telegram ID">
+        <input type="number" id="newBalance" placeholder="Update Balance">
+        <button onclick="updateBalance()">Update Balance</button>
+        <button onclick="banUser()" style="background: red; margin-top: 5px;">Ban/Unban User</button>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

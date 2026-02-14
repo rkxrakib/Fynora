@@ -1,0 +1,36 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+body { background-color: #0b0e11; color: white; padding-bottom: 80px; }
+
+.page { display: none; padding: 20px; animation: fadeIn 0.3s; }
+.active { display: block; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* Header & Avatar */
+.header { display: flex; align-items: center; gap: 15px; margin-bottom: 25px; }
+.avatar { width: 50px; height: 50px; border-radius: 50%; border: 2px solid #f97316; }
+.badge { background: #ea580c; font-size: 10px; padding: 2px 8px; border-radius: 10px; text-transform: uppercase; }
+
+/* Stats Cards */
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
+.card { background: #1c1f26; padding: 15px; border-radius: 15px; text-align: center; border: 1px solid #2d3748; }
+.card strong { color: #f97316; font-size: 18px; }
+.card p { font-size: 10px; color: #718096; margin-top: 5px; }
+
+/* Items */
+.daily-checkin, .task-item { background: #1c1f26; padding: 15px; border-radius: 15px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; border: 1px solid #2d3748; }
+.empty-tasks { text-align: center; background: #1c1f26; padding: 40px; border-radius: 20px; color: #4a5568; }
+
+/* Task Button */
+button { background: #ea580c; border: none; color: white; padding: 8px 15px; border-radius: 10px; font-weight: bold; cursor: pointer; }
+
+/* Navbar */
+.navbar { position: fixed; bottom: 0; width: 100%; background: #0b0e11; border-top: 1px solid #2d3748; display: flex; justify-content: space-around; padding: 10px 0; font-size: 10px; text-align: center; }
+.navbar div { color: #718096; cursor: pointer; }
+
+/* Profile Styles */
+.profile-header { text-align: center; margin-bottom: 30px; }
+.large-avatar { width: 80px; height: 80px; background: orange; border-radius: 50%; margin: 0 auto 10px; }
+.google-btn { width: 100%; margin-top: 15px; background: white; color: black; }
+.binding-section { background: #1c1f26; padding: 15px; border-radius: 15px; }
+#twitterStatus { color: #f97316; font-weight: bold; float: right; cursor: pointer; }
